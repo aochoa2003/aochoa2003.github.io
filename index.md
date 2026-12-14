@@ -4,10 +4,10 @@ Hi, I'm Armando! I'm a Professional Meteorology student at MSU Denver with a min
 
 ## Experience & Projects
 
-**Colorado Seasonal Reservoir Storage — ESIIL Research Intern (May–Jul 2026)**
+**Colorado Seasonal Reservoir Storage — ESIIL Research Intern (May–Jul 2026)**<br>
 Studied how seasonal climate conditions relate to reservoir storage across Colorado. Worked in Python with PRISM climate data and Bureau of Reclamation RISE reservoir data, and used OLS regression to model the relationship.
 
-**Forecaster Shadowing — NOAA, Boulder (Nov–Dec 2025)**
+**Forecaster Shadowing — NOAA, Boulder (Nov–Dec 2025)**<br>
 Shadowed an operational forecaster, including the preparation of Terminal Aerodrome Forecasts (TAFs) for Denver International Airport.
 
 ## Skills
